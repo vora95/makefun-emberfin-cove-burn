@@ -1,0 +1,19 @@
+/* Emberfin Cove page frame: the cove fills the screen, the hint stays out of the water. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #071018; height: 100%; }
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(1200px 700px at 50% 30%, #12303e 0%, #071018 70%);
+}
+#stage { position: relative; width: min(1280px, 100vw); }
+#water {
+  display: block; width: 100%; height: auto; border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .65), 0 0 0 1px rgba(255, 190, 110, .25);
+  cursor: crosshair; touch-action: none;
+}
+#hint {
+  margin-top: 10px; text-align: center; color: #9fc3c9; font-size: 14px;
+  letter-spacing: .02em;
+}
+#hint b { color: #ffd9a0; font-weight: 600; }
